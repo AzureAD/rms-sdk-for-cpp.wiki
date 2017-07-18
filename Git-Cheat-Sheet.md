@@ -2,7 +2,7 @@
 * Inspired by http://nvie.com/posts/a-successful-git-branching-model/. 
 * Main branches: master, dev
   * master reflects code already released 
-  * dev reflects state with latest delivered development changes for next release. ***Every*** merge from dev to master is a new release. 
+  * dev reflects state with latest delivered development changes for next release. **Every merge from dev to master is a new release.** 
 * Supporting branches: the naming convention for these are discussed separately below. 
   * Feature branches
     * For each feature, and must merge back only into dev. 
