@@ -14,7 +14,7 @@
 * Use the format "item type"/"item name", where item type could be ‘feature’ (for feature work items), ‘fix’ (for fixing bugs), ‘hotfix’ (for hotfix branches), ‘release’ (for release branches). 
 * Use hyphens to separate multiple words in the item name
 * Examples: feature/windows-port, feature/doc-tracking, fix/sample-app, hotfix/clear-adal-cache
-* Use private/"your alias" prefix for any personal experiments that you might be doing to indicate to other developers not to push to these branches. For example: private/anuprat/philosophers-stone is where I try to create the philosophers stone and you should stay out of it. Private branches can come in handy in various scenarios, for example if you want to test your changes across platforms using our continuous integration capabilities before pushing to dev. Push your changes to a temporary private branch, run CI, and then if everything works push to dev.
+* Use private/"your alias" prefix for any personal experiments that you might be doing to indicate to other developers not to push to these branches. For example: private/anuprat/philosophers-stone is where I try to create the philosophers stone. Private branches can come in handy in various scenarios, for example if you want to test your changes across platforms using our continuous integration capabilities before pushing to dev. Push your changes to a temporary private branch, run CI, and then if everything works push to dev.
 
 ### Writing commit messages.
 * http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html. 
