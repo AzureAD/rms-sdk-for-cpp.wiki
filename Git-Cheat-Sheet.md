@@ -55,3 +55,9 @@ git add -u //stages modified and deleted, without new
 
 ### Push local branch to remote:   
 ``` git push -u origin <branch> ```
+
+### Delete remote branch:   
+``` git push origin --delete <your_branch> ```
+
+### Delete local branch:  
+git branch -d <branch_name>
