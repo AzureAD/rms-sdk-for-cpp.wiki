@@ -12,4 +12,4 @@ Here are a few pages to get started:
 * Using EVO token endpoints.
 * Sample app bug fixes.
 
-See all [news]().
+See all [news](https://github.com/AzureAD/rms-sdk-for-cpp/wiki/What's-New).
