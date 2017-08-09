@@ -1,6 +1,6 @@
 Here are a few pages to get started:
 * [MSDN Documentation](https://docs.microsoft.com/en-gb/information-protection/develop/active-directory-rights-management-services-multi-platform-thin-client-sdk-portal)
-* [How to Build]()
+* [How to Build](https://github.com/AzureAD/rms-sdk-for-cpp/wiki/How-to-Build)
 * [How to Use]()
 
 ## What's New 
