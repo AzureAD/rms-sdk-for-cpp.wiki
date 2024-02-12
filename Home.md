@@ -3,6 +3,14 @@ Here are a few pages to get started:
 * [How to Build](https://github.com/AzureAD/rms-sdk-for-cpp/wiki/How-to-Build)
 * [How to Use](https://github.com/AzureAD/rms-sdk-for-cpp/wiki/How-to-Use)
 
+# Archived!
+
+This repository is no longer maintained and has been archived. Please migrate to the Microsoft Information Protection SDK.
+
+https://aka.ms/mipsdkdocs
+https://aka.ms/mipsdksamples
+https://aka.ms/mipsdkbins
+
 ## What's New 
 ### May 2017
 ### V 4.2.0 Release
